@@ -1,0 +1,7 @@
+                                Tour Id: 102
+                                Departure Place: Kanyakumari
+                                Destination: Singapore
+                                Departure Date: 15-05-2025
+                                Arrival Date: 23-05-2025
+                                Price: $1500
+                                Availability: 42

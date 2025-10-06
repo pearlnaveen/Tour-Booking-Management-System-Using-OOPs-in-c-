@@ -1,0 +1,8 @@
+                                Tour Id: 203
+                                Departure Place: Mumbai
+                                Destination: Kashmir
+                                Duration: 10 Days
+                                Departure Date: 13-05-2025
+                                Arrival Date: 23-05-2025
+                                Price: $700
+                                Availability: 50

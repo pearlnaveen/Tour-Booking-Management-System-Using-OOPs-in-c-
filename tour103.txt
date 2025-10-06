@@ -1,0 +1,8 @@
+                                Tour Id: 103
+                                Departure Place: Chennai
+                                Destination: Maldives
+                                Duration: 10 Days
+                                Departure Date: 13-05-2025
+                                Arrival Date: 23-05-2025
+                                Price: $1000
+                                Availability: 50

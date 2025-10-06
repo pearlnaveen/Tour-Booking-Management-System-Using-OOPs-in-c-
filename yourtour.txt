@@ -1,0 +1,39 @@
+                                              ----- Tour Booking Summary -----
+
+                                Booking ID: 189
+
+                                Passenger 1 Details:
+                                Customer ID: 472
+                                Name: Naveen
+                                Age: 25
+                                Gender: M
+                                Phone Number: 6374668011
+
+                                Booking Date and Time: Mon Jun 30 20:16:48 2025
+                                Seats Booked: 1
+                                Total Price(incl GST) : $1250
+
+                                Package Type: International
+
+                                Tour Details:
+                                Tour Id: 101
+                                Departure Place: Kerala
+                                Destination: France
+                                Duration: 7 Days
+                                Departure Date: 01-05-2025
+                                Arrival Date: 07-05-2025
+                                Price: $1250
+                                Availability: 25
+
+                                Payment Method: Card
+                                Card ending with 2515
+                                Amount Paid: $1250
+                                Change Returned: $0.00
+
+                                Tickets once purchased cannot be non-refundable/non-cancellable...
+                                By paying and booking you are agreeing to our terms and services...
+                                                    (for terms & conditions visit www.tourmgntt&s.com)
+                                The above mentioned prices are inclusive of foods and accommodation...
+
+                                                    ----- FOR ANY QUERIES CONTACT +91 6374668011 -----
+                                                    ----- THANK YOU FOR BOOKING WITH US. BON VOYAGE -----

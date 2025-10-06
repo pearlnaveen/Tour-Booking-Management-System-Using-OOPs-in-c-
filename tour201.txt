@@ -1,0 +1,8 @@
+                                Tour Id: 201
+                                Departure Place: Kerala
+                                Destination: Manali
+                                Duration: 7 Days
+                                Departure Date: 01-05-2025
+                                Arrival Date: 07-05-2025
+                                Price: $900
+                                Availability: 25

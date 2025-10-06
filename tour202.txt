@@ -1,0 +1,8 @@
+                                Tour Id: 202
+                                Departure Place: Kanyakumari
+                                Destination: Goa
+                                Duration: 8 Days
+                                Departure Date: 15-05-2025
+                                Arrival Date: 23-05-2025
+                                Price: $800
+                                Availability: 42

@@ -1,0 +1,8 @@
+                                Tour Id: 101
+                                Departure Place: Kerala
+                                Destination: France
+                                Duration: 7 Days
+                                Departure Date: 01-05-2025
+                                Arrival Date: 07-05-2025
+                                Price: $1250
+                                Availability: 25
